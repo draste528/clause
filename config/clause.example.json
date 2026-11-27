@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "managed_apps": [
+    {
+      "label": "Controlled probe",
+      "platform": "macos",
+      "signing_id": "example.clause.probe",
+      "team_id": "EXAMPLETEAM",
+      "helpers": []
+    }
+  ],
+  "conditions": {
+    "vpn": {
+      "enabled": true,
+      "provider": "tunnelblick",
+      "profiles": ["example-primary", "example-backup"],
+      "connect_automatically": false,
+      "attempts_per_profile": 2
+    },
+    "public_ip": {
+      "enabled": true,
+      "ipv4_cidrs": ["192.0.2.0/24"],
+      "ipv6_cidrs": [],
+      "ipv6_mode": "block",
+      "probe_url": "https://probe.example.invalid/ip"
+    },
+    "time_zone": {
+      "enabled": true,
+      "id": "Europe/Berlin",
+      "set_automatically": false
+    }
+  }
+}
