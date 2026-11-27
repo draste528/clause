@@ -14,6 +14,7 @@
 .dump/
 captures/
 diagnostics/
+!/internal/diagnostics/
 .clause-local/
 dist/
 build/

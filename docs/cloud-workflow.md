@@ -1,6 +1,8 @@
 # Cloud development workflow
 
-The repository is the source of truth. Bootstrap on `main`, then use a branch and PR for each milestone. The initial development task runs in a Codex Cloud environment linked to `draste528/clause`. Use repository-scoped access. Start with no download or setup script, no secret, and no network access needed during the task. Keep live VPN and Developer ID credentials off the cloud task.
+The repository is the source of truth. Bootstrap on `main`, then use a branch and PR for each milestone. The initial development task runs in a Codex Cloud environment linked to `draste528/clause`. Use repository-scoped access. Codex Cloud may install tools and dependencies from trusted sources without a size cap or routine approval. Verify toolchain checksums and keep downloads out of Git. Once Go is installed, the portable core builds and runs offline with the standard library. Keep live VPN and Developer ID credentials off the cloud task.
+
+On the owner's personal computer, preflight downloads and enforce 100 MB (100,000,000 bytes) per file and per download command. If a required download exceeds the limit or its size is unknown, do not start it. Report what is needed, its known size, and the exact commands for the owner to run. Do not split downloads to bypass the limit. Cloud approval applies only in Codex Cloud.
 
 ## First cloud task
 
